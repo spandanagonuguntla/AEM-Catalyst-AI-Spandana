@@ -1,0 +1,2 @@
+experiment,candidate_id,stage,acquisition_score,ni_fraction,fe_fraction,co_fraction,temperature,duration,loading,overpotential_mV,tafel_slope_mV_dec,degradation_mV_h,weight_overpotential_mV,weight_tafel_slope_mV_dec,weight_degradation_mV_h,pareto_count,pareto_optimal,ideal_distance
+35,411,autonomous,0.00338823536336107,0.5076915408772685,0.3100408840592309,0.18226757506350064,152.08571587055678,2.8477474277224473,0.9986052340688607,274.0108578209339,45.11780234851263,0.5064112897053858,0.11808497908026382,0.8465319911200703,0.03538302979966586,8,True,0.18796673166262806

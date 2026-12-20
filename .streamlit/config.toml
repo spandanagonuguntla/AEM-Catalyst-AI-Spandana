@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#389D87"
+backgroundColor = "#F8FBFA"
+secondaryBackgroundColor = "#E8F4F0"
+textColor = "#203531"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+baseFontSize = 16
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false

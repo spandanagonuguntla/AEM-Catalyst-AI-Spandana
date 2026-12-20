@@ -1,0 +1,2 @@
+strategy,doe_method,seed,noise_std_mV,candidate_pool,initial_experiments,total_experiments,initial_best_mV,final_best_mV,improvement_mV,improvement_percent,best_candidate_id,best_true_mV,final_validation_RMSE_mV,experimental_utilization_percent
+ei,lhs,42,3.0,1000,25,50,279.2209141458849,267.6065590869198,11.614355058965089,4.159557708810065,265,268.7122015046451,8.469621658582302,5.0
